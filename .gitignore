@@ -1,0 +1,6 @@
+.venv/
+.idea/
+__pycache__/
+mains/app.all
+mains/app.errors
+*.log
